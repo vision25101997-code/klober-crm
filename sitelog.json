@@ -1,5 +1,22 @@
 [
   {
+    "version": "v7",
+    "date": "2026-12-19",
+    "time": "14:43",
+    "note": "עדכן את האתר",
+    "changed": [
+      "index",
+      "blog",
+      "docs",
+      "legal",
+      "login",
+      "pricing",
+      "security"
+    ],
+    "commit": "https://github.com/vision25101997-code/klober-site/commit/c9534baca8811d29fd798f1b14c19996b5f4c49a",
+    "live": true
+  },
+  {
     "version": "v6",
     "date": "2026-12-19",
     "time": "14:01",
